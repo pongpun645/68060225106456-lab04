@@ -1,4 +1,6 @@
 // รายการอุปกรณ์ทั้งหมด (จาก Lab 3 ให้ไว้ ไม่ต้องแก้)
+
+
 import type { Equipment } from "../types";
 import { EquipmentRow } from "./EquipmentRow";
 
@@ -15,3 +17,4 @@ export function EquipmentList({ items }: ListProps) {
     </ul>
   );
 }
+
